@@ -2099,3 +2099,21 @@
 {"t": "2026-11-30T20:25:31+00:00", "event": "screenshot_rendered", "company": "Home \u00b7 EsthetiX Dental", "file": "869ead6f29.png"}
 {"t": "2026-11-30T20:25:35+00:00", "event": "sent", "company": "Home \u00b7 EsthetiX Dental", "to": "contact@esthetixdental.ro", "followup": true}
 {"t": "2026-11-30T20:27:05+00:00", "event": "run_done", "run": 150}
+{"t": "2026-12-01T04:12:08+00:00", "event": "run_start", "run": 151, "niche": "eu_b2b_saas"}
+{"t": "2026-12-01T04:12:14+00:00", "event": "ddg_error", "query": "HR software startup London small business", "err": "No results found."}
+{"t": "2026-12-01T04:12:17+00:00", "event": "ddg_error", "query": "SaaS tool for construction companies UK", "err": "No results found."}
+{"t": "2026-12-01T04:12:19+00:00", "event": "discover_done", "niche": "eu_b2b_saas", "added": 1}
+{"t": "2026-12-01T04:12:24+00:00", "event": "enriched", "company": "B2B SaaS Pricing Strategy UK: Models, Metrics & Tax (2026 ...", "email": false, "country": "GB", "status": "no_email"}
+{"t": "2026-12-01T04:12:26+00:00", "event": "compose_skip", "company": "Top 25 B2B SaaS development agencies based in Romania", "reason": "no_prompt_sample"}
+{"t": "2026-12-01T04:12:46+00:00", "event": "compose_error", "company": "eCosmetics: Popular Brands, Fast Free Shipping, 100% Guaranteed", "err": "Expecting value: line 1 column 1 (char 0)"}
+{"t": "2026-12-01T04:12:46+00:00", "event": "screenshot_rendered", "company": "Clinica Stomatologic\u0103 Platinum Dental Center Cluj-Napoca", "file": "f3f9548a83.png"}
+{"t": "2026-12-01T04:12:46+00:00", "event": "screenshot_rendered", "company": "(English) Empire Dental", "file": "b8dd4df70a.png"}
+{"t": "2026-12-01T04:12:46+00:00", "event": "screenshot_rendered", "company": "List of technology startups in Romania", "file": "4aee5a99f7.png"}
+{"t": "2026-12-01T04:12:46+00:00", "event": "screenshot_rendered", "company": "Best HR Software for UK Small Business (2026)", "file": "77ffb5fc2c.png"}
+{"t": "2026-12-01T04:12:46+00:00", "event": "screenshot_rendered", "company": "Dentist in Timisoara, Dental Clinic Timi\u0219oara", "file": "046a7eabaf.png"}
+{"t": "2026-12-01T04:12:46+00:00", "event": "screenshot_rendered", "company": "COSMETIC Definition & Meaning", "file": "803b2a4352.png"}
+{"t": "2026-12-01T04:12:46+00:00", "event": "screenshot_rendered", "company": "Cosmetis", "file": "a55a51fdd4.png"}
+{"t": "2026-12-01T04:12:46+00:00", "event": "screenshot_rendered", "company": "eCosmetics: Popular Brands, Fast Free Shipping, 100% Guaranteed", "file": "fee69d48bc.png"}
+{"t": "2026-12-01T04:12:46+00:00", "event": "screenshot_rendered", "company": "all", "file": "0063be5a45.png"}
+{"t": "2026-12-01T04:12:46+00:00", "event": "screenshot_rendered", "company": "Home \u00b7 EsthetiX Dental", "file": "869ead6f29.png"}
+{"t": "2026-12-01T04:12:50+00:00", "event": "run_done", "run": 151}
